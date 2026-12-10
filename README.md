@@ -31,3 +31,8 @@ This project automates the installation and enrollment of Wazuh agents on Window
 ## Project Status
 
 Automated deployment was successfully demonstrated in a Hyper-V lab using a Windows domain controller and an Ubuntu Wazuh server. Future improvements include historical hardware tracking, automated cleanup of inactive agents and further testing across reimaged workstations.
+
+## AI Disclosure 
+
+ChatGPT was used in creating the `Deploy-Wazuh.ps1` script, installation PowerShell commands, and review of the documentation.  
+
