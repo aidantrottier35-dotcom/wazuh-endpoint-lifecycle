@@ -23,7 +23,7 @@ This project automates the installation and enrollment of Wazuh agents on Window
 
 1. Install and configure the Wazuh server running on your choice of Linux.
 2. Create a network share containing the PowerShell script and MSI installer for Wazuh.
-3. Adjust the configuration variables in `Deploy-Wazuh.ps1` to match your environment. IE: $Manager for the Wazuh manager IP, and $Organization for the prefix name.
+3. Adjust the configuration variables in [Deploy-Wazuh.ps1](Deploy-Wazuh.ps1) to match your environment. IE: $Manager for the Wazuh manager IP, and $Organization for the prefix name.
 4. Configure a Group Policy computer startup script.
 5. Restart the target computer and verify enrollment in the Wazuh dashboard.
 ## Documentation
