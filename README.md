@@ -1,5 +1,7 @@
 # Automated Wazuh Endpoint Lifecycle Management
 
+![Wazuh Agent Dashboard](images/Pasted image 20261210163254.png)
+
 ## Summary
 
 This project automates the installation and enrollment of Wazuh agents on Windows computers using PowerShell and Active Directory Group Policy. The project addresses the challenge of maintaining consistent security monitoring when computers are newly provisioned, replaced or reimaged.
