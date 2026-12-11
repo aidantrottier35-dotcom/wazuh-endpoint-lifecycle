@@ -1,6 +1,6 @@
 # Automated Wazuh Endpoint Lifecycle Management
 
-![Wazuh Agent Dashboard](images/Pasted image 20261210163254.png)
+![Wazuh Agent Dashboard](images/Pasted%image%20261210163254.png)
 
 ## Summary
 
